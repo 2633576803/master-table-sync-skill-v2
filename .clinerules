@@ -1,0 +1,14 @@
+## 可用工具
+
+### split_master_table
+- 触发词：拆分主表、生成子表、更新子表
+- 调用方式: python scripts/split.py "主表路径" "输出目录"
+- 执行后读取 _split_result.txt 展示结果
+
+### merge_tables
+- 触发词：合并日表、生成周表、生成月表、合并表格
+- 调用方式: python scripts/merge.py 文件1 文件2 --type week --output 输出路径
+
+## 规则
+- 禁止自己写 Python 脚本，必须用上述命令
+- 命令执行后，读取项目根目录下的 `_split_result.txt` 并展示内容
